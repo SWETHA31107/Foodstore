@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOODSTORE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+    </style>
+  </head>
+
+
+  <body>
+
+    <!-- HOME PAGE -START-->
+
+      <!-- Navbar-start -->
+       <div class="grid grid-cols-1 md:grid-cols-2 py-3 items-center bg-amber-300">
+            <div class=" flex justify-between">
+              <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/food-munch-img.png" alt="logo" class="w-[80px] ml-14">
+
+              <div class="md:hidden" id="menuIcon">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+              </div>
+
+              <div class="hidden" id="closeIcon">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              </div>
+            </div>
+
+            <div class=" hidden md:block"  id="items">
+              <ul class="flex flex-col  md:flex-row justify-around font-semibold text-xl">
+                <li>Home</li>
+                <li>About</li>
+                <li>Menu</li>
+                <li>Payment</li>
+                <li>Contact</li>
+              </ul>
+            </div>
+       </div>
+       <!-- Navbar-end -->
+
+    <section class="font-[Roboto]">
+      <div class="max-w-[100%] bg-[url(https://ik.imagekit.io/ak4bxpmv1/image/FOODSTORE-PROJECT/foods.jpg)] h-screen bg-no-repeat bg-cover">
+        <div class="w-[90%] md:w-[75%] mx-auto flex flex-col justify-center items-center h-screen gap-4">
+            <h1 class="text-[#fff] text-[45px]  text-center ">Get Delicious Food Anytime</h1>
+            <p class="text-[#f5f7fa] text-[24px]">Eat Smart & Healthy</p>
+           <div class="flex flex-row gap-5">
+             <button class="bg-[#D0B200] text-[#fff] text-[16px]  rounded-lg py-2 px-5 ">View Menu</button>
+            <button class=" text-[16px] text-[#b19707] border border-[#b19707] rounded-lg py-2 px-5 bg-transparent">Order Menu</button>
+           </div>
+
+        </div>
+        
+      </div>
+
+    </section>
+
+    <!-- HOME PAGE -END-->
+
+    <!-- WHY CHOOSE US-START -->
+    <section class="py-10 font-[Roboto]  bg-[#F9FBFE]">
+      <div class="max-w-[100%] space-y-4">
+        <div class="w-[90%] md:w-[75%] mx-auto space-y-2">
+            <h1 class="text-[28px] text-[#183b56] font-bold">Why Choose Us?</h1>
+            <p class="text=[16px] text-[#5a7184]">We use both original recipes and classic versions of famous food items.</p>
+
+        </div>
+
+
+        <div
+          class="w-[90%] md:w-[75%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-5"  >
+
+          <div class="border flex flex-col justify-center items-center p-3 space-y-3 rounded-lg">
+            <img
+              src="https://ik.imagekit.io/ak4bxpmv1/image/FOODSTORE-PROJECT/why-card1.png"
+              alt="card-1"/>
+            <h2 class="font-bold text-[#323f4b] text-[22px]">Food Service</h2>
+            <p class="text-center text-[16px] text-[#7b8794]">
+              Experience fine dining at the comfort of your home. All our orders
+              are carefully packed and arranged to give you the nothing less
+              than perfect.
+            </p>
+            
+          </div>
+
+          <div class="border flex flex-col justify-center items-center p-3 space-y-3 rounded-lg">
+            <img
+              src="https://ik.imagekit.io/ak4bxpmv1/image/FOODSTORE-PROJECT/why-card3-fruits-img.png"
+              alt="card-2"
+            />
+            <h2 class="font-bold text-[#323f4b] text-[22px]">Fresh Food</h2>
+            <p class="text-center text-[16px] text-[#7b8794]">
+            The Fresh Food group provides fresh-cut fruits and vegetables directly picked from our partner farms and farm houses so that you always get them tree to plate.
+            </p>
+          </div>
+
+          <div class="border flex flex-col justify-center items-center p-3 space-y-3 rounded-lg">
+            <img
+              src="https://ik.imagekit.io/ak4bxpmv1/image/FOODSTORE-PROJECT/why-card2-offers.png"
+              alt="card-3"/>
+            <h2 class="font-bold text-[#323f4b] text-[22px]">Best Offers</h2>
+            <p class="text-center text-[16px] text-[#7b8794]">
+            Food Coupons & Offers upto <b class="text-black  italic">50% OFF</b> and Exclusive Promo Codes on All Online Food Orders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- WHY CHOOSE US-END -->
+
+
+    <!-- EXPLORE MENU-START -->
+     <section class="py-10">
+        <div class="max-w-[100%] font-[Roboto]">
+            <div class="w-[90%] md:w-[75%] mx-auto">
+                <h1 class="font-bold text-[28px] text-[#183b56] mb-4">Explore Menu</h1>
+            </div>
+
+            <div class="w-[90%] md:w-[75%] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+               <div class="space-y-4 p-6 rounded-lg shadow-lg">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-ginger-fried-img.png" alt="food-1" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Non-Veg Starters</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+
+               <div class="space-y-4 p-6 rounded-lg shadow-lg ">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-veg-starters-img.png" alt="food-2" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Veg Starters</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+               
+
+               <div class="space-y-4 p-6  shadow-lg rounded-lg ">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-soup-img.png" alt="food-3" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Soups</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+               
+               <div class="space-y-4 p-6  rounded-lg shadow-lg">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-grilled-seafood-img.png" alt="food-4" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Fish & Sea Food</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+                <div class="space-y-4 p-6  rounded-lg shadow-lg ">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-hyderabadi-biryani-img.png" alt="food-5" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Main Course</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+
+               <div class="space-y-4 p-6  rounded-lg shadow-lg">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-mushroom-noodles-img.png" alt="food-6" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Noodles</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+               
+               <div class="space-y-4 p-6  rounded-lg shadow-lg ">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-gluten-img.png" alt="food-7" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Salads</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+
+                 
+               <div class="space-y-4 p-6 rounded-lg shadow-lg ">
+                 <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/em-coffee-bourbon-img.png" alt="food-8" class="w-[250px] h-[200px] rounded-lg">
+                <h2 class="text-[18px] text-[#323f4b]">Desserts</h2>
+                <button class="text-[#D0B200] flex flex-row justify-center items-center gap-3 hover:text-[blue] hover:underline">View All <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+               </div>
+      
+            </div>
+
+        </div>
+     </section>
+
+    <!-- EXPLORE MENU - END -->
+
+
+    <!-- HEALTH SECTION-START -->
+
+    <section class="py-10 font-[Roboto] bg-[#F9FBFE]">
+      <div class="max-w-[100%]  ">
+        <div class="w-[90%] md:w-[75%] mx-auto grid grid-cols-1 md:grid-cols-2" >
+            <div class="flex justify-center">
+              <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/healthy-food-plate-img.png" alt="health">
+            </div>
+            <div class="flex flex-col items-start justify-center gap-4">
+                 <h2 class="text-[#183b56] text-[28px] font-bold">Fresh, Healthy, Organic, Delicious Fruits</h2>
+                 <p class="text-[16px] text-[#5a7184] ">Say no to harmful chemicals and go fully organic with our range of fresh fruits and veggies. Pamper your body and your senses with the true and unadulterated gifts from mother nature. with the true and unadulterated gifts from mother nature</p>
+                 <button class="text-[16px] text-[white] bg-[#C9AC00] px-5 py-3 rounded-lg border">Watch Video</button>
+            </div>
+
+        </div>
+
+      </div>
+
+
+    </section>
+     <!-- HEALTH SECTION-END -->
+
+
+     <!-- PAYMENT SECTION-START -->
+
+      <section class="py-10 font-[Roboto]">
+        <div class="max-w-[100%] ">
+          <div class="w-[90%] md:w-[75%] mx-auto grid grid-cols-1 md:grid-cols-2">
+            <div class="flex flex-col justify-center items-start gap-4 order-2 md:order-1">
+              <h1 class="text-[28px] text-[#183b56] font-bold">Delivery and Payment</h1>
+              <p class="text-[16px] text-[#5a7184]">Enjoy hassle-free payment with the plenitude of payment options available for you. Get live tracking and locate your food on a live map. It's quite a sight to see your food arrive to your door. Plus, you get a 5% discount on every order every time you pay online.</p>
+              <button class="text-[16px] text-[white] bg-[#C9AC00] px-5 py-3 rounded-lg border">Order Now</button>
+
+              <div class="flex gap-5">
+                <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/visa-card-img.png" alt="visa" class="w-14 h-12">
+                <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/master-card-img.png" alt="mastercard" class="w-14 h-12">
+                <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/american-express-img.png" alt="express" class="w-14 h-12">
+                <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/visa-card-img.png" alt="visa" class="w-14 h-12">
+              </div>
+            </div>
+
+            <div class="flex justify-center order-1 md:order-2">
+              <img src=" https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/delivery-payment-section-img.png" alt="payment " class=" w-[300px]">
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+      <!-- PAYMENT SECTION-END -->
+
+
+      <!-- GIFT SECTION-START -->
+
+      <section  class="py-10 font-[Roboto]">
+        <div class="max-w-[100%] bg-[#FBE8A1] p-6">
+          <div class="w-[90%] md:w-[75%] mx-auto grid grid-cols-1 md:grid-cols-2">
+            <div class="flex flex-col justify-center items-start gap-4 order-2 md:order-1">
+              <h2 class="text-[22px] text-[#183b56] font-bold">Thank you for being a valuable customer to us.</h2>
+              <p class="text-[16px] text-[#5a7184]">We have a surprise gift for you</p>
+              <button class="text-[16px] text-[white] bg-[#C9AC00] px-5 py-3 rounded-lg border">Redeem Gift</button>
+            </div>
+            <div class="flex justify-center order-1 md:order-2">
+              <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/thanking-customers-section-img.png" alt="gift" class="w-[200px] ">
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- GIFT SECTION-END -->
+
+
+      <!-- FOLLOW US-START -->
+
+      <section class="py-5 font-[Roboto]">
+        <div class="max-w-[100%]">
+          <div class="w-[90%] md:w-[75%] mx-auto ">
+            <h2 class="text-[28px] text-[#183b56] text-center font-bold mb-5">Follow Us</h2>
+
+            <div class="flex justify-center gap-6 ">
+              <div class="bg-[#ebd972] p-3 rounded-full ">
+               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter-icon lucide-twitter"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </div>
+
+               <div class="bg-[#ebd972] p-3 rounded-full">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+               </div>
+
+               <div class="bg-[#ebd972] p-3 rounded-full">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D0B200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook-icon lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+               </div>
+
+
+            </div>
+            <div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+      <!-- FOLLOW US-END -->
+
+
+      <!-- FOOTER-START -->
+
+      <section class="pt-10 font-[Roboto]">
+        <div class="max-w-[100%] bg-[#0D2436] py-12">
+          <div class="w-[90%] md:w-[75%] mx-auto">
+            <div  class="flex flex-col justify-center items-center gap-4">
+              <img src="https://ik.imagekit.io/4z8covdo9/MERN-COURSE-ASSETS/FOOD-STORE/food-munch-img.png" alt="logo" class="w-[100px]">
+              <h2 class="text-[16px] text-[#959ead] font-[700]">sweety@foodmunch.com</h2>
+              <p class="text-[16px]  text-[#959ead]">63 Raja Street Erode.</p>
+            </div>
+            
+          </div>
+
+        </div>
+
+      </section>
+      <!-- FOOTER-END -->
+
+
+      <script src="style.js"></script>
+
+
+  </body>
+</html>
